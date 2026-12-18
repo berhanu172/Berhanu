@@ -136,7 +136,7 @@
                 <h3 class="card-title h5">EOTC Membership Registration System</h3>
                 <p class="card-text">A complete system for registering members of the Ethiopian Orthodox Tewahedo Church. The bilingual Amharic and English interface uses a manuscript-inspired look.</p>
                 <p class="tech mt-auto mb-3">Go, REST API, HTML, CSS, JavaScript</p>
-                <a href="#" class="btn btn-sm btn-accent align-self-start">View project</a>
+                <button type="button" class="btn btn-sm btn-accent align-self-start" data-bs-toggle="modal" data-bs-target="#eotcModal">View project</button>
               </div>
             </div>
           </div>
@@ -212,6 +212,29 @@
       <p class="copyright mb-0 mt-3">&copy; <span id="year">2026</span> Berhanu. All rights reserved.</p>
     </div>
   </footer>
+
+  <!-- EOTC PROJECT DETAILS -->
+  <div class="modal fade" id="eotcModal" tabindex="-1" aria-labelledby="eotcModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="eotcModalLabel">EOTC Membership Registration System</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <!-- Add a screenshot named eotc-screenshot.png to show it here -->
+          <img src="eotc-screenshot.png" alt="Screenshot of the EOTC Membership Registration System" class="img-fluid rounded mb-3" onerror="this.style.display='none'">
+          <p>A complete system for registering members of the Ethiopian Orthodox Tewahedo Church. It has a bilingual Amharic and English interface with a manuscript-inspired look, and a Go REST API built with only the standard library.</p>
+          <h3 class="h6">Built with</h3>
+          <p class="mb-0">Go, REST API, HTML, CSS, JavaScript</p>
+        </div>
+        <div class="modal-footer">
+          <a href="https://github.com/Berhanu172" target="_blank" rel="noopener" class="btn btn-accent">View code on GitHub</a>
+          <button type="button" class="btn btn-outline-accent" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
